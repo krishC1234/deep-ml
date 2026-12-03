@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:36:46.506Z",
+  "generated_at": "2026-12-03T19:55:14.872Z",
   "items": {
     "problem:411": {
       "kind": "problem",
@@ -35,6 +35,19 @@
       "path": "math/0068-prefix-cache-hit-rate-and-ttft",
       "first_solved_at": "2026-12-03T19:36:45.830Z",
       "last_pushed_at": "2026-12-03T19:36:45.830Z"
+    },
+    "problem:414": {
+      "kind": "problem",
+      "id": "414",
+      "title": "Compute Arithmetic Intensity and Classify Bottleneck",
+      "difficulty": "easy",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/414",
+      "path": "problems/0414-compute-arithmetic-intensity-and-classify-bottleneck",
+      "first_solved_at": "2026-12-03T19:55:14.148Z",
+      "last_pushed_at": "2026-12-03T19:55:14.148Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
