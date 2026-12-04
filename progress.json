@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:38:08.928Z",
+  "generated_at": "2026-12-04T21:03:04.142Z",
   "items": {
     "problem:411": {
       "kind": "problem",
@@ -59,6 +59,17 @@
       "path": "math/0045-uniform-quantization-scale-and-zero-point",
       "first_solved_at": "2026-12-04T20:38:08.326Z",
       "last_pushed_at": "2026-12-04T20:38:08.326Z"
+    },
+    "math:69": {
+      "kind": "math",
+      "id": "69",
+      "title": "Quantized KV: Scale, Zero-Point, and Extra Bytes",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/69",
+      "path": "math/0069-quantized-kv-scale-zero-point-and-extra-bytes",
+      "first_solved_at": "2026-12-04T21:03:03.591Z",
+      "last_pushed_at": "2026-12-04T21:03:03.591Z"
     }
   }
 }
