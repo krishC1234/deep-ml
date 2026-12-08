@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:26:35.440Z",
+  "generated_at": "2026-12-08T23:10:13.754Z",
   "items": {
     "problem:411": {
       "kind": "problem",
@@ -96,6 +96,19 @@
       "last_pushed_at": "2026-12-08T22:26:34.822Z",
       "language": "python",
       "lines": 6
+    },
+    "problem:416": {
+      "kind": "problem",
+      "id": "416",
+      "title": "Compute Attention Memory Traffic and FLOPs",
+      "difficulty": "medium",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/416",
+      "path": "problems/0416-compute-attention-memory-traffic-and-flops",
+      "first_solved_at": "2026-12-08T23:10:12.870Z",
+      "last_pushed_at": "2026-12-08T23:10:12.870Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
