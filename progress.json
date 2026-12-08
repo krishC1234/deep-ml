@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:03:04.142Z",
+  "generated_at": "2026-12-08T22:17:44.298Z",
   "items": {
     "problem:411": {
       "kind": "problem",
@@ -70,6 +70,19 @@
       "path": "math/0069-quantized-kv-scale-zero-point-and-extra-bytes",
       "first_solved_at": "2026-12-04T21:03:03.591Z",
       "last_pushed_at": "2026-12-04T21:03:03.591Z"
+    },
+    "problem:417": {
+      "kind": "problem",
+      "id": "417",
+      "title": "Classify LLM Prefill vs Decode as Compute-Bound or Memory-Bound",
+      "difficulty": "medium",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/417",
+      "path": "problems/0417-classify-llm-prefill-vs-decode-as-compute-bound-or-memory-bound",
+      "first_solved_at": "2026-12-08T22:17:43.675Z",
+      "last_pushed_at": "2026-12-08T22:17:43.675Z",
+      "language": "python",
+      "lines": 42
     }
   }
 }
