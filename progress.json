@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:10:13.754Z",
+  "generated_at": "2026-12-09T20:51:35.484Z",
   "items": {
     "problem:411": {
       "kind": "problem",
@@ -109,6 +109,19 @@
       "last_pushed_at": "2026-12-08T23:10:12.870Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:418": {
+      "kind": "problem",
+      "id": "418",
+      "title": "Estimate KV Cache Size from Model Config",
+      "difficulty": "medium",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/418",
+      "path": "problems/0418-estimate-kv-cache-size-from-model-config",
+      "first_solved_at": "2026-12-09T20:51:34.585Z",
+      "last_pushed_at": "2026-12-09T20:51:34.585Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
