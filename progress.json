@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:00:05.671Z",
+  "generated_at": "2026-12-10T00:55:00.157Z",
   "items": {
     "problem:411": {
       "kind": "problem",
@@ -161,6 +161,19 @@
       "last_pushed_at": "2026-12-09T23:00:04.322Z",
       "language": "python",
       "lines": 20
+    },
+    "problem:1302": {
+      "kind": "problem",
+      "id": "1302",
+      "title": "INT8 KV-Cache Quantize and Dequantize",
+      "difficulty": "medium",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/1302",
+      "path": "problems/1302-int8-kv-cache-quantize-and-dequantize",
+      "first_solved_at": "2026-12-10T00:54:59.421Z",
+      "last_pushed_at": "2026-12-10T00:54:59.421Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
