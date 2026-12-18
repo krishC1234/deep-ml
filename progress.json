@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:42:50.412Z",
+  "generated_at": "2026-12-18T21:23:44.804Z",
   "items": {
     "problem:411": {
       "kind": "problem",
@@ -187,6 +187,19 @@
       "last_pushed_at": "2026-12-18T20:42:49.560Z",
       "language": "python",
       "lines": 32
+    },
+    "problem:1308": {
+      "kind": "problem",
+      "id": "1308",
+      "title": "Repetition, Frequency, Presence Penalties and Stop Sequences",
+      "difficulty": "easy",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/1308",
+      "path": "problems/1308-repetition-frequency-presence-penalties-and-stop-sequences",
+      "first_solved_at": "2026-12-18T21:23:44.045Z",
+      "last_pushed_at": "2026-12-18T21:23:44.045Z",
+      "language": "python",
+      "lines": 36
     }
   }
 }
