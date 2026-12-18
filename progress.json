@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:23:44.804Z",
+  "generated_at": "2026-12-18T21:56:49.741Z",
   "items": {
     "problem:411": {
       "kind": "problem",
@@ -200,6 +200,19 @@
       "last_pushed_at": "2026-12-18T21:23:44.045Z",
       "language": "python",
       "lines": 36
+    },
+    "problem:1055": {
+      "kind": "problem",
+      "id": "1055",
+      "title": "Greedy Streaming Decoder with KV Cache",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/1055",
+      "path": "problems/1055-greedy-streaming-decoder-with-kv-cache",
+      "first_solved_at": "2026-12-18T21:56:46.396Z",
+      "last_pushed_at": "2026-12-18T21:56:46.396Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
