@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:56:49.741Z",
+  "generated_at": "2026-12-20T00:16:15.979Z",
   "items": {
     "problem:411": {
       "kind": "problem",
@@ -213,6 +213,19 @@
       "last_pushed_at": "2026-12-18T21:56:46.396Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:495": {
+      "kind": "problem",
+      "id": "495",
+      "title": "Analyzing Memory Fragmentation in LLM Serving",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/495",
+      "path": "problems/0495-analyzing-memory-fragmentation-in-llm-serving",
+      "first_solved_at": "2026-12-20T00:16:15.389Z",
+      "last_pushed_at": "2026-12-20T00:16:15.389Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
