@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:17:58.579Z",
+  "generated_at": "2026-12-28T22:30:20.974Z",
   "items": {
     "problem:411": {
       "kind": "problem",
@@ -248,6 +248,19 @@
       "path": "math/0066-online-softmax-running-max-and-correction",
       "first_solved_at": "2026-12-28T21:17:57.887Z",
       "last_pushed_at": "2026-12-28T21:17:57.887Z"
+    },
+    "problem:493": {
+      "kind": "problem",
+      "id": "493",
+      "title": "Building a Virtual Memory System for KV Cache",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/493",
+      "path": "problems/0493-building-a-virtual-memory-system-for-kv-cache",
+      "first_solved_at": "2026-12-28T22:30:20.364Z",
+      "last_pushed_at": "2026-12-28T22:30:20.364Z",
+      "language": "python",
+      "lines": 77
     }
   }
 }

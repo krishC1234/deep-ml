@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**20** solved · 14 problems · 0 labs · 6 math · 0 intuition
+**21** solved · 15 problems · 0 labs · 6 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -18,6 +18,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [KV Cache Size Estimator for MLA vs MHA vs GQA](https://www.deep-ml.com/problems/1012) | easy | 2026-12-09 | [solution](problems/1012-kv-cache-size-estimator-for-mla-vs-mha-vs-gqa) |
 | [Per-Token Decode Latency from Memory Bandwidth](https://www.deep-ml.com/problems/1214) | easy | 2026-12-08 | [solution](problems/1214-per-token-decode-latency-from-memory-bandwidth) |
 | [Repetition, Frequency, Presence Penalties and Stop Sequences](https://www.deep-ml.com/problems/1308) | easy | 2026-12-18 | [solution](problems/1308-repetition-frequency-presence-penalties-and-stop-sequences) |
+| [Building a Virtual Memory System for KV Cache](https://www.deep-ml.com/problems/493) | medium | 2026-12-28 | [solution](problems/0493-building-a-virtual-memory-system-for-kv-cache) |
 | [Classify LLM Prefill vs Decode as Compute-Bound or Memory-Bound](https://www.deep-ml.com/problems/417) | medium | 2026-12-08 | [solution](problems/0417-classify-llm-prefill-vs-decode-as-compute-bound-or-memory-bound) |
 | [Compute Attention Memory Traffic and FLOPs](https://www.deep-ml.com/problems/416) | medium | 2026-12-08 | [solution](problems/0416-compute-attention-memory-traffic-and-flops) |
 | [Estimate KV Cache Size from Model Config](https://www.deep-ml.com/problems/418) | medium | 2026-12-09 | [solution](problems/0418-estimate-kv-cache-size-from-model-config) |
