@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:30:20.974Z",
+  "generated_at": "2026-12-29T00:01:26.645Z",
   "items": {
     "problem:411": {
       "kind": "problem",
@@ -261,6 +261,19 @@
       "last_pushed_at": "2026-12-28T22:30:20.364Z",
       "language": "python",
       "lines": 77
+    },
+    "problem:492": {
+      "kind": "problem",
+      "id": "492",
+      "title": "Implementing PagedAttention: Block-wise Attention Computation",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/492",
+      "path": "problems/0492-implementing-pagedattention-block-wise-attention-computation",
+      "first_solved_at": "2026-12-29T00:01:25.963Z",
+      "last_pushed_at": "2026-12-29T00:01:25.963Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
